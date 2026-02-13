@@ -1,0 +1,6 @@
+module Pods_IosMobile {
+  umbrella header "Pods-IosMobile-umbrella.h"
+
+  export *
+  module * { export * }
+}
